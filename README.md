@@ -2,9 +2,11 @@
 
 Estudio Ingeniería Informática en UADE y soy técnica agropecuaria. Vivo en Buenos Aires y busco mi primer trabajo o pasantía en tecnología.
 
-## Proyecto
+## Proyectos
 
 **[StreamManager](https://github.com/basualdomartinamb-ops/streammanager):** programa de consola en Python para organizar la grilla de canales de streaming. Lo hicimos en equipo para Programación I.
+
+**[Copa de Algoritmia 2026](https://github.com/basualdomartinamb-ops/algoritmia-2026):** los tres desafíos de programación sobre fútbol que resolvimos en equipo en el concurso de UADE. Quedamos entre los primeros 15 de 50 equipos.
 
 ## Con qué trabajo
 
@@ -13,8 +15,7 @@ Estudio Ingeniería Informática en UADE y soy técnica agropecuaria. Vivo en Bu
 
 ## Algo más
 
-- Quedamos entre los primeros 15 de 50 equipos en Algoritmia, el concurso de programación de UADE.
-- A futuro me gustaría unir la informática con el agro.
+A futuro me gustaría unir la informática con el agro.
 
 ## Contacto
 
