@@ -8,6 +8,8 @@ Estudio Ingeniería Informática en UADE y soy técnica agropecuaria. Vivo en Bu
 
 **[Copa de Algoritmia 2026](https://github.com/basualdomartinamb-ops/algoritmia-2026):** los tres desafíos de programación sobre fútbol que resolvimos en equipo en el concurso de UADE. Quedamos entre los primeros 15 de 50 equipos.
 
+**[Carta digital](https://github.com/basualdomartinamb-ops/carta-digital-demo):** una carta de restaurante para el celular, con buscador y filtros. Es una versión de muestra, con datos inventados, de un proyecto en el que estoy trabajando con ayuda de Claude.
+
 ## Con qué trabajo
 
 - **Python:** funciones, validación de datos y archivos JSON y CSV
